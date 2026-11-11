@@ -46,3 +46,6 @@ vim.opt.confirm = true
 vim.opt.showmode = false
 vim.opt.list = true
 vim.opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
+
+vim.opt.diffopt:append 'algorithm:histogram'
+vim.opt.fillchars:append { diff = '╱' }

@@ -27,6 +27,7 @@ vim.pack.add {
   gh 'MeanderingProgrammer/render-markdown.nvim',
 
   gh 'coder/claudecode.nvim',
+  gh 'sindrets/diffview.nvim',
 }
 
 require('guess-indent').setup {}
