@@ -7,5 +7,6 @@ require('which-key').setup {
     { '<leader>d', group = '[D]elete' },
     { '<leader>a', group = '[A]I Claude' },
     { '<leader>m', group = '[M]arkdown' },
+    { '<leader>t', group = '[T]ranslate' },
   },
 }

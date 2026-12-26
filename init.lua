@@ -17,6 +17,7 @@ require 'plugins.which-key'
 require 'plugins.formatter'
 require 'plugins.markdown'
 require 'plugins.claudecode'
+require 'plugins.pantran'
 
 require 'blink'
 require 'lsp'

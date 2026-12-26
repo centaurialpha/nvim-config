@@ -65,6 +65,10 @@
       "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
     },
+    "pantran.nvim": {
+      "rev": "b87c3ae48cba4659587fb75abd847e5b7a7c9ca0",
+      "src": "https://github.com/potamides/pantran.nvim"
+    },
     "render-markdown.nvim": {
       "rev": "9c235bedc4f96145e63fcad5b78cd78bce8822c4",
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"

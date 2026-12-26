@@ -28,6 +28,8 @@ vim.pack.add {
 
   gh 'coder/claudecode.nvim',
   gh 'sindrets/diffview.nvim',
+
+  gh 'potamides/pantran.nvim',
 }
 
 require('guess-indent').setup {}
